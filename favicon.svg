@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 0 210 210"><path fill="#D43E08" d="M0 100H200V164A46 46 0 0 1 154 210H46A46 46 0 0 1 0 164Z"/><path fill="#FF5A1F" d="M46 0H130.55A33 33 0 0 0 164.01 38.99A33 33 0 0 0 200 72.86V154A46 46 0 0 1 154 200H46A46 46 0 0 1 0 154V46A46 46 0 0 1 46 0Z"/><circle cx="66" cy="114" r="26" fill="#FFFFFF"/><circle cx="74" cy="106" r="12.5" fill="#151B45"/><circle cx="79" cy="101" r="4" fill="#FFFFFF"/><circle cx="128" cy="114" r="26" fill="#FFFFFF"/><circle cx="136" cy="106" r="12.5" fill="#151B45"/><circle cx="141" cy="101" r="4" fill="#FFFFFF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 0 200 200">
+  <style>
+    .top { fill: #0b4a50 }
+    @media (prefers-color-scheme: dark) { .top { fill: #fff } }
+  </style>
+  <path class="top" fill-rule="evenodd" d="M0 84V36A36 36 0 0 1 36 0H96A36 36 0 0 1 132 36V84H91L101.947 127.788A5 5 0 0 1 97.097 134H34.903A5 5 0 0 1 30.053 127.788L41 84ZM52.75 14.5A4.75 4.75 0 0 0 52.75 24H79.25A4.75 4.75 0 0 0 79.25 14.5Z"/>
+  <path fill="#ffb400" fill-rule="evenodd" d="M0 93.5H28.833L20.837 125.485A14.5 14.5 0 0 0 34.903 143.5H97.097A14.5 14.5 0 0 0 111.163 125.485L103.167 93.5H132V164A36 36 0 0 1 96 200H36A36 36 0 0 1 0 164ZM43.75 180A3.75 3.75 0 0 0 43.75 187.5H88.25A3.75 3.75 0 0 0 88.25 180Z"/>
+</svg>
